@@ -52,12 +52,3 @@ My B.Sc. project: an AI-assisted system for cross-border payments.<br>
 </table>
 
 Also: [Tradelly-Lite](https://github.com/Yaser-07/Tradelly-Lite), an MVP for trade teams to run jobs, quotes, invoices and timesheets (voice assistant in progress).
-
-## Activity
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yaser-07&layout=compact&hide_border=true&count_private=true&langs_count=6" alt="Top languages">
-  <img height="165" src="https://streak-stats.demolab.com/?user=Yaser-07&hide_border=true" alt="Contribution streak">
-</p>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Yaser-07&hide_border=true&area=true&theme=minimal" alt="Contribution graph">
