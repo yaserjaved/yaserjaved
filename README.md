@@ -1,10 +1,16 @@
-<img src="assets/banner.png" alt="Yaser Javed Mohammed" width="100%">
+<img src="assets/banner.png" alt="Yaser Javed Mohammed. Founder of a B2B agency. I build AI tools for real operations problems." width="100%">
 
-I live in Amsterdam and run Celestial Maze, a small B2B agency. I sell the projects, work out the technical side with the client's IT people and run a few developers. I also build my own tools.
+<p align="center">
+  <a href="https://yaserjaved.cv">yaserjaved.cv</a> &nbsp;·&nbsp;
+  <a href="https://countess.vercel.app">Try Countess</a> &nbsp;·&nbsp;
+  <a href="https://founderchallenge.quest">Try The Founder Challenge</a>
+</p>
 
-For my M.Sc. thesis I built an online experiment to test whether an AI analysis changes how founders judge a startup idea. 162 founders took part.
+I run Celestial Maze, a small B2B agency in Amsterdam. I sell the projects, work out the technical side with the client's IT people and run a few developers. I also build my own tools.
 
-M.Sc. Entrepreneurship (UvA and VU Amsterdam), B.Sc. Computer Science. Site: [yaserjaved.cv](https://yaserjaved.cv)
+For my M.Sc. thesis I built an online experiment to test whether an AI analysis changes how founders judge a startup idea. 162 founders took part, and the thesis got a 9 out of 10.
+
+**Stack:** TypeScript, React, Next.js, Python, FastAPI, Supabase, PostgreSQL
 
 ## Projects
 
