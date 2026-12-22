@@ -1,4 +1,4 @@
-# Yaser Javed Mohammed
+<img src="assets/banner.png" alt="Yaser Javed Mohammed" width="100%">
 
 I live in Amsterdam and run Celestial Maze, a small B2B agency. I sell the projects, work out the technical side with the client's IT people and run a few developers. I also build my own tools.
 
@@ -17,7 +17,7 @@ Take a photo of a delivery and its invoice. It counts the crates, checks them ag
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Yaser-07/founder-challenge"><img src="assets/founder-challenge.png" alt="The Founder Challenge"></a><br>
-<b><a href="https://github.com/Yaser-07/founder-challenge">The Founder Challenge</a></b><br>
+<b><a href="https://github.com/Yaser-07/founder-challenge">The Founder Challenge</a></b> (<a href="https://archetype-trail.lovable.app">try it</a>)<br>
 The experiment app from my thesis. Half the founders saw an AI analysis of each idea and half didn't. React, TypeScript, Supabase.
 </td>
 </tr>
