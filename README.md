@@ -2,11 +2,12 @@
 
 <p align="center">
   <a href="https://yaserjaved.cv"><img src="https://img.shields.io/badge/yaserjaved.cv-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://celestialmaze.com"><img src="https://img.shields.io/badge/Celestial_Maze-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Celestial Maze"></a>
   <a href="https://countess.vercel.app"><img src="https://img.shields.io/badge/Try_Countess-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Try Countess"></a>
   <a href="https://founderchallenge.quest"><img src="https://img.shields.io/badge/Try_The_Founder_Challenge-111111?style=for-the-badge&logo=rocket&logoColor=white" alt="Try The Founder Challenge"></a>
 </p>
 
-I run Celestial Maze, a small B2B agency in Amsterdam. I sell the projects, work out the technical side with the client's IT people and run a few developers. I also build my own tools.
+I run [Celestial Maze](https://celestialmaze.com), a small B2B agency in Amsterdam. I sell the projects, work out the technical side with the client's IT people and run a few developers. I also build my own tools.
 
 For my M.Sc. thesis I built an online experiment to test whether an AI analysis changes how founders judge a startup idea. 162 founders took part, and the thesis got a 9 out of 10.
 
