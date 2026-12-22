@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="Yaser Javed Mohammed: founder of a B2B agency, builds AI tools for real operations problems. Amsterdam." width="100%"></p>
+<p align="center"><img src="assets/banner.png" alt="Yaser Javed Mohammed: runs a B2B agency and builds AI tools for real operations problems. Amsterdam." width="100%"></p>
 
 <p align="center">
   <a href="https://yaserjaved.cv"><img src="https://img.shields.io/badge/yaserjaved.cv-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
