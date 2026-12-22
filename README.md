@@ -1,16 +1,25 @@
 <img src="assets/header.png" alt="Yaser Javed Mohammed. Founder of a B2B agency. I build AI tools for real operations problems." width="100%">
 
 <p align="center">
-  <a href="https://yaserjaved.cv">yaserjaved.cv</a> &nbsp;·&nbsp;
-  <a href="https://countess.vercel.app">Try Countess</a> &nbsp;·&nbsp;
-  <a href="https://founderchallenge.quest">Try The Founder Challenge</a>
+  <a href="https://yaserjaved.cv"><img src="https://img.shields.io/badge/yaserjaved.cv-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://countess.vercel.app"><img src="https://img.shields.io/badge/Try_Countess-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Try Countess"></a>
+  <a href="https://founderchallenge.quest"><img src="https://img.shields.io/badge/Try_The_Founder_Challenge-111111?style=for-the-badge&logo=rocket&logoColor=white" alt="Try The Founder Challenge"></a>
 </p>
 
 I run Celestial Maze, a small B2B agency in Amsterdam. I sell the projects, work out the technical side with the client's IT people and run a few developers. I also build my own tools.
 
 For my M.Sc. thesis I built an online experiment to test whether an AI analysis changes how founders judge a startup idea. 162 founders took part, and the thesis got a 9 out of 10.
 
-**Stack:** TypeScript, React, Next.js, Python, FastAPI, Supabase, PostgreSQL
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind">
+</p>
 
 ## Projects
 
