@@ -1,6 +1,13 @@
 <img src="assets/header.png" alt="Yaser Javed Mohammed. Founder of a B2B agency. I build AI tools for real operations problems." width="100%">
 
 <p align="center">
+  <a href="https://linkedin.com/in/yaserjaved"><img
+      src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmc
+      vMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJ
+      WNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMWgtMi43OXY4LjM3aDIuNzl
+      2LTQuOTNjMC0uNzcuNjItMS40IDEuMzktMS40YTEuNCAxLjQgMCAwIDEgMS40IDEuNHY0LjkzaDIuNzVNNi44OCA4LjU2YTEuNjggMS42OCAwIDAgMCAxLjY4LTEuNjhjMC0uOTMtLjc
+      1LTEuNjktMS42OC0xLjY5YTEuNjkgMS42OSAwIDAgMC0xLjY5IDEuNjljMCAuOTMuNzYgMS42OCAxLjY5IDEuNjhtMS4zOSA5Ljk0di04LjM3SDUuNXY4LjM3aDIuNzd6Ii8%2BPC9zd
+      mc%2B" alt="LinkedIn"></a>
   <a href="https://yaserjaved.cv"><img src="https://img.shields.io/badge/yaserjaved.cv-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
   <a href="https://celestialmaze.com"><img src="https://img.shields.io/badge/Celestial_Maze-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Celestial Maze"></a>
   <a href="https://countess.vercel.app"><img src="https://img.shields.io/badge/Try_Countess-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Try Countess"></a>
