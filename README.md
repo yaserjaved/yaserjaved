@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/yaserjaved"><img
-      src="https://custom-icon-badges.demolab.com/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+      src="https://custom-icon-badges.demolab.com/badge/LinkedIn-111111?style=for-the-badge&logo=person&logoColor=white" alt="LinkedIn"></a>
   <a href="https://celestialmaze.com"><img src="https://img.shields.io/badge/Celestial_Maze-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Celestial Maze"></a>
   <a href="https://countess.vercel.app"><img src="https://img.shields.io/badge/Try_Countess-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Try Countess"></a>
   <a href="https://founderchallenge.quest"><img src="https://img.shields.io/badge/Try_The_Founder_Challenge-111111?style=for-the-badge&logo=rocket&logoColor=white" alt="Try The Founder Challenge"></a>
