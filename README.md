@@ -1,4 +1,4 @@
-<img src="assets/banner.png" alt="Yaser Javed Mohammed. Founder of a B2B agency. I build AI tools for real operations problems." width="100%">
+<img src="assets/header.png" alt="Yaser Javed Mohammed. Founder of a B2B agency. I build AI tools for real operations problems." width="100%">
 
 <p align="center">
   <a href="https://yaserjaved.cv">yaserjaved.cv</a> &nbsp;·&nbsp;
