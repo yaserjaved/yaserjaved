@@ -26,32 +26,32 @@ For my M.Sc. thesis I built an online experiment to test whether an AI analysis 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Yaser-07/countess"><img src="assets/countess.png" alt="Countess"></a>
-<h3><a href="https://github.com/Yaser-07/countess">Countess</a></h3>
+<a href="https://github.com/yaserjaved/countess"><img src="assets/countess.png" alt="Countess"></a>
+<h3><a href="https://github.com/yaserjaved/countess">Countess</a></h3>
 Take a photo of a delivery and its invoice. It counts the crates, checks them against the invoice and writes the claim email for anything missing. Includes an accuracy eval.<br>
 <sub>Next.js · FastAPI · Supabase · structured outputs</sub> · <a href="https://countess.vercel.app">try it</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Yaser-07/founder-challenge"><img src="assets/founder-challenge.png" alt="The Founder Challenge"></a>
-<h3><a href="https://github.com/Yaser-07/founder-challenge">The Founder Challenge</a></h3>
+<a href="https://github.com/yaserjaved/founder-challenge"><img src="assets/founder-challenge.png" alt="The Founder Challenge"></a>
+<h3><a href="https://github.com/yaserjaved/founder-challenge">The Founder Challenge</a></h3>
 The experiment app from my thesis. Half the founders saw an AI analysis of each idea and half didn't. 162 Dutch founders took part.<br>
 <sub>React · TypeScript · Supabase</sub> · <a href="https://founderchallenge.quest">try it</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Yaser-07/call-first"><img src="assets/call-first.png" alt="Call First"></a>
-<h3><a href="https://github.com/Yaser-07/call-first">Call First</a></h3>
+<a href="https://github.com/yaserjaved/call-first"><img src="assets/call-first.png" alt="Call First"></a>
+<h3><a href="https://github.com/yaserjaved/call-first">Call First</a></h3>
 Which customers should a retention team call first, and is the call worth it? Made-up customers, and every guess can be changed on the page.<br>
 <sub>TypeScript · React · tested pricing logic</sub> · <a href="https://yaserjaved.cv/call-first/">try it</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Yaser-07/FinCrypt"><img src="assets/fincrypt.png" alt="FinCrypt"></a>
-<h3><a href="https://github.com/Yaser-07/FinCrypt">FinCrypt</a></h3>
+<a href="https://github.com/yaserjaved/FinCrypt"><img src="assets/fincrypt.png" alt="FinCrypt"></a>
+<h3><a href="https://github.com/yaserjaved/FinCrypt">FinCrypt</a></h3>
 My B.Sc. project on cross-border payments.<br>
 <sub>TypeScript · React</sub> · <a href="https://fincryptai.netlify.app/">try it</a>
 </td>
 </tr>
 </table>
 
-Also [Tradelly-Lite](https://github.com/Yaser-07/Tradelly-Lite): jobs, quotes, invoices and timesheets for small trade businesses. Still unfinished.
+Also [Tradelly-Lite](https://github.com/yaserjaved/Tradelly-Lite): jobs, quotes, invoices and timesheets for small trade businesses. Still unfinished.
